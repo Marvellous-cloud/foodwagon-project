@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodwaGon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+<body>
+
+    <!-- ==========navbar ========-->
+   
+        <div class="nav">
+                <div class="logo"> <img src="./Images/logo.png">
+                    <h2><span class="food">food</span><span class="wagon">waGon</span></h2>
+                </div>
+
+                <div class="text-nav">
+                    <p>Deliver to :<i class="fa-solid fa-location-dot"></i><span>current Location</span> Mirpur 1 Bus Stand, Dhaka</p>
+                </div>
+
+                <div class="right-nav">
+                    <div class="search-food-nav">  
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search Food">
+                    </div>    
+
+                    <div class="login-box">
+                        <a href="#"><i class="fa-solid fa-user"></i>Login</a>
+                    </div>
+                </div>
+        </div>
+         <header>
+            <!-- ===========hero-section============ -->
+        <div class="hero-section">
+            <h1>Are you starving?</h1>
+            <p>within a few clicks, few meals that are accessible near you</p>
+
+            <div class="hero-section-text">
+                <a class="delivery" href="#"> <i class="fa-solid fa-motorcycle"></i> Delivery</a>
+                 <a class="pickup" href="#"><i class="fa-solid fa-bag-shopping"></i> Pickup</a>
+
+                <div class="address-box">
+                    <div class="input-area">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <input type="text" placeholder="Enter Your Address">
+                    </div>  
+                      <button class="Btn1" onclick="findFood()"> Find Food</button>
+                </div>
+            </div>
+        </div>    
+    </header>
+    <!-- ================SECTION 1============= -->
+    <section class="offer-area">
+        <div class="offer-box">
+            <div class="image-price-discount">
+                <img src="./Images/Flat Hill Slingback.png" alt="Flat Hill Slingback">
+
+                <div class="price-discount">
+                    <h2>15</h2>
+                    <div>
+                        <span>%</span>
+                        <p>Off</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Greys Vage</h3>
+            <p class="days">6 days Remaining</p>
+        </div>
+
+        <div class="offer-box">
+            <div class="image-price-discount">
+                <img src="./Images/Ocean Blue Ring.png" alt="Ocean Blue Ring">
+
+                <div class="price-discount">
+                    <h2>10</h2>
+                    <div>
+                        <span>%</span>
+                        <p>Off</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Ocean Blue Ring</h3>
+            <p class="days">6 days Remaining</p>
+        </div>
+
+        <div class="offer-box">
+            <div class="image-price-discount">
+                <img src="./Images/Brown Leathered Wallet.png" alt="Brown Leathered Wallet">
+
+                <div class="price-discount">
+                    <h2>25</h2>
+                    <div>
+                        <span>%</span>
+                        <p>Off</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Brown Leathered Wallet</h3>
+            <p class="days">6 days Remaining</p>
+        </div>
+
+        <div class="offer-box">
+            <div class="image-price-discount">
+                <img src="./Images/Silverside Wristwatch.png" alt="Silverside Wristwatch">
+
+                <div class="price-discount">
+                    <h2>20</h2>
+                    <div>
+                        <span>%</span>
+                        <p>Off</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Silverside Wristwatch</h3>
+            <p class="days">6 days Remaining</p>
+        </div>
+    </section>
+
+    <section class="work-section">
+    <h3>How does it work</h3>
+
+        <div class="work-box">
+            <div class="work-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <h4>Select location</h4>
+                <p>Choose the location where your food will be delivered.</p>
+            </div>
+
+            <div class="work-item">
+                <i class="fa-solid fa-bell-concierge"></i>
+                <h4>Choose order</h4>
+                <p>Check over hundred of menus to pick your favourite food.</p>
+            </div>
+
+            <div class="work-item">
+                <i class="fa-solid fa-money-check-dollar"></i>
+                <h4>Pay advanced</h4>
+                <p>It's quick, safe, and simple. Select several methods of payment.</p>
+            </div>
+
+            <div class="work-item">
+                <i class="fa-solid fa-burger"></i>
+                <h4>Enjoy meals</h4>
+                <p>Food is made and delivered directly to your home.</p>
+            </div>
+        </div>
+    </section>
+    <!-- ============== POPULAR ITEMS ============== -->
+
+<section class="popular-section">
+
+    <h2>Popular items</h2>
+
+    <div class="popular-container">
+
+        <div class="arrow">
+            <i class="fa-solid fa-chevron-left"></i>
+        </div>
+
+        <div class="popular-box">
+            <img src="./Images/Cheese Burger.png" alt="Cheese Burger">
+            <h3>Cheese Burger</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Burger Arena</p>
+            <h4>$3.88</h4>
+            <button onclick="orderFood()"> Order now</button>
+        </div>
+
+        <div class="popular-box">
+            <img src="./Images/Toffe's Cake.png" alt="Toffe's Cake">
+            <h3>Toffe's Cake</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Top Sticks</p>
+            <h4>$4.00</h4>
+            <button onclick="orderFood()"> Order now</button>
+        </div>
+
+        <div class="popular-box">
+            <img src="./Images/Dancake.png" alt="Dancake">
+            <h3>Dancake</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Cake World</p>
+            <h4>$1.99</h4>
+            <button onclick="orderFood()"> Order now</button>
+        </div>
+
+        <div class="popular-box">
+            <img src="./Images/Crispy Sandwitch.png" alt="Crispy Sandwich">
+            <h3>Crispy Sandwich</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Fastfood Dine</p>
+            <h4>$3.00</h4>
+            <button onclick="orderFood()"> Order now</button>
+        </div>
+
+        <div class="popular-box">
+            <img src="./Images/Thai Soup.png" alt="Thai Soup">
+            <h3>Thai Soup</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Foody Man</p>
+            <h4>$2.79</h4>
+            <button onclick="orderFood()"> Order now</button>
+        </div>
+
+        <div class="arrow">
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+    </div>
+</section>
+<!-- SAMAD CODE -->
+        <div class="section-body">    
+            <section class="section-2">
+            <h2 class="featured-title">Featured Restaurants</h2>
+            <div class="restaurant-container">
+                <!-- Card 1 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Food world.png" alt="">
+                        <span class="discount">20% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Food world.png" class="restaurant-logo" alt="Food World">
+                        <div class="restaurant-text">
+                            <h3>Food World</h3>
+                            <p><i class="fa-solid fa-star"></i> 46</p>
+                        </div>
+                    </div>
+                    <button class="tomorrow">Opens Tomorrow</button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Pizza hub.png" alt="">
+                        <span class="discount">10% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Pizza hub.png" class="restaurant-logo" alt="Pizza Hub">
+                        <div class="restaurant-text">
+                            <h3>Pizza Hub</h3>
+                            <p><i class="fa-solid fa-star"></i> 40</p>
+                        </div>
+                    </div>
+                    <button class="tomorrow">Opens Tomorrow</button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Donuts hut Pancakes.png" alt="">
+                        <span class="discount">15% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Donuts hut.png" class="restaurant-logo" alt="Donuts Hut">
+                        <div class="restaurant-text">
+                            <h3>Donuts Hut</h3>
+                            <p><i class="fa-solid fa-star"></i> 20</p>
+                        </div>
+                    </div>
+                    <button class="open">Open Now</button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Donuts hut Cupcakes.png" alt="">
+                        <span class="discount">15% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Subway.png" class="restaurant-logo" alt="Subway">
+                        <div class="restaurant-text">
+                            <h3>Subway</h3>
+                            <p><i class="fa-solid fa-star"></i> 50</p>
+                        </div>
+                    </div>
+                    <button class="open">Open Now</button>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Ruby tuesday.png" alt="">
+                        <span class="discount">10% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Ruby tuesday.png" class="restaurant-logo" alt="Ruby Tuesday">
+                        <div class="restaurant-text">
+                            <h3>Ruby Tuesday</h3>
+                            <p><i class="fa-solid fa-star"></i> 50</p>
+                        </div>
+                    </div>
+                    <button class="open">Open Now</button>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Kuakata Fried Chicken Grilled Chicken.png" alt="">
+                        <span class="discount">10% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - KFC.png" class="restaurant-logo" alt="KFC">
+                        <div class="restaurant-text">
+                            <h3>Kuakata Fried Chicken</h3>
+                            <p><i class="fa-solid fa-star"></i>50</p>
+                        </div>
+                    </div>
+                    <button class="open">Open Now</button>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Kuakata Fried Chicken Soup.png" alt="">
+                        <span class="discount">10% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Kuakata Fried Chicken.png" class="restaurant-logo" alt="Kuakata">
+                        <div class="restaurant-text">
+                            <h3>Kuakata Fried Chicken</h3>
+                            <p><i class="fa-solid fa-star"></i> 50</p>
+                        </div>
+                    </div>
+                    <button class="open">Open Now</button>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="restaurant-card">
+                    <div class="image-box">
+                        <img src="images/Featured Restaurant - Taco bell.png" alt="">
+                        <span class="discount">10% off</span>
+                        <span class="fast"><i class="fa-solid fa-bolt-lightning"></i>Fast</span>
+                    </div>
+
+                    <div class="restaurant-info">
+                        <img src="images/Logo - Taco bell.png" class="restaurant-logo" alt="Taco Bell">
+                        <div class="restaurant-text">
+                            <h3>Taco Bell</h3>
+                            <p><i class="fa-solid fa-star"></i> 50</p>
+                        </div>
+                    </div>
+                    <button class="open">Open Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- View All Button -->
+        <div class="view-all-container">
+            <button class="view-all-btn">
+                View All →
+            </button>
+        </div>
+
+        <!-- Search By Food -->
+        <section class="search-food">
+            <div class="search-header">
+                <h2>Search by Food</h2>
+                <a href="#">
+                    View All 
+                </a>
+            </div>
+            <div class="food-grid">
+                <div class="food-item">
+                    <img src="images/Search by Food - Pizza.png" alt="">
+                    <h3>Pizza</h3>
+                </div>
+
+                <div class="food-item">
+                    <img src="images/Search by Food - Burger.png" alt="">
+                    <h3>Burger</h3>
+                </div>
+
+                <div class="food-item">
+                    <img src="images/Search by Food - Noodles.png" alt="">
+                    <h3>Noodles</h3>
+                </div>
+
+                <div class="food-item">
+                    <img src="images/Search by Food - Sub-sandwiches.png" alt="">
+                    <h3>Sub-sandwich</h3>
+                </div>
+
+                <div class="food-item">
+                    <img src="images/Search by Food - Chowmein.png" alt="">
+                    <h3>Chowmein</h3>
+                </div>
+
+                <div class="food-item">
+                    <img src="images/Search by Food - Steak.png" alt="">
+                    <h3>Steak</h3>
+                </div>
+
+            </div>
+        </section>
+        <section class="install-section">
+            <!-- Floating Feature Card -->
+            <div class="feature-box">
+                <div class="feature">
+                        <img src="./Images/dis-img.png" alt="">
+                    <div>
+                        <h3>Daily<br>Discounts</h3>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="feature">
+                    <img src="./Images/loc-image.png" alt="">
+                    <div>
+                        <h3>Live<br>Tracking</h3>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+                <div class="feature">
+                    <img src="./Images/clock-img.png" alt="">
+                    <div>
+                        <h3>Quick<br>Delivery</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Install App -->
+        <section class="install-app">
+            <div class="install-container">
+                <!-- Phone -->
+                <div class="phone">
+                    <img src="./Images/phone.png" alt="Phone">
+                </div>
+                <!-- Text -->
+                <div class="install-text">
+                    <h2>Install the app</h2>
+                    <p>
+                        It's never been easier to order food.
+                        Look for the finest of restaurants in your area.
+                    </p>
+                    <div class="store-buttons">
+                        <div class="store-box">
+                            <i class="fa-brands fa-apple"></i>
+                            <div>
+                                <small>Download on the</small>
+                                <h3>App Store</h3>
+                            </div>
+                        </div>
+
+                        <div class="store-box">
+                            <i class="fa-brands fa-google-play"></i>
+                            <div>
+                                <small>Download on</small>
+                                <h3>Google Play</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </section>
+
+    <!-- /* FEMI PART */
+ FEATURE SECTION -->
+
+<section class="food-deals">
+
+    <div class="deal-card">
+        <div class="deal-text">
+            <h2>Best deals <span>Crispy Sandwiches</span></h2>
+            <p>
+                Enjoy the large size of sandwiches. Complete your meal with the
+                perfect slice of sandwiches.
+            </p>
+            <button>PROCEED TO ORDER <i class="fa-solid fa-angle-right"></i></button>
+        </div>
+
+        <div class="deal-image">
+            <img src="./Images/Best Deals - Crispy Sandwitches.png" alt="">
+        </div>
+    </div>
+
+
+    <div class="deal-card">
+        <div class="deal-image">
+            <img src="./Images/Celebrate Parties - Fried Chicken.png" alt="">
+        </div>
+        <div class="deal-text">
+            <h2>Celebrate parties with <span>Fried Chicken</span></h2>
+            <p>
+                Get the best fried chicken smeared with lip smacking lemon chili
+                flavor. Check out best deals for fried chicken.
+            </p>
+            <button>PROCEED TO ORDER <i class="fa-solid fa-angle-right"></i></button>
+        </div>
+    </div>
+
+    <div class="deal-card">
+        <div class="deal-text">
+            <h2>Wanna eat hot & <span>spicy Pizza?</span></h2>
+            <p>
+                Pair up with a friend and enjoy the hot and crispy pizza pops.
+                Try it with the best deals.
+            </p>
+            <button>PROCEED TO ORDER <i class="fa-solid fa-angle-right"></i></button>
+        </div>
+        <div class="deal-image">
+            <img src="./Images/Hot and Spicy Pizza.png" alt="">
+        </div>
+    </div>
+</section>
+
+<!-- ================= ORDER SECTION ================= -->
+
+<section class="order-banner">
+    <h2>Are you ready to order <br> with the best deals?</h2>
+    <button>PROCEED TO ORDER <i class="fa-solid fa-angle-right"></i></button>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer-area">
+    <div class="city-list">
+        <div>
+            <h4>OUR TOP CITIES</h4>
+            <p>San Francisco</p>
+            <p>Miami</p>
+            <p>San Diego</p>
+            <p>East Bay</p>
+            <p>Long Beach</p>
+        </div>
+        <div>
+            <p class="empty-header">&nbsp;</p>
+            <p>Los Angeles</p>
+            <p>Washington DC</p>
+            <p>Seattle</p>
+            <p>Portland</p>
+            <p>Nashville</p>
+        </div>
+        <div>
+            <p class="empty-header">&nbsp;</p>
+            <p>New York City</p>
+            <p>Orange County</p>
+            <p>Atlanta</p>
+            <p>Charlotte</p>
+            <p>Denver</p>
+        </div>
+        <div>
+            <p class="empty-header">&nbsp;</p>
+            <p>Chicago</p>
+            <p>Phoenix</p>
+            <p>Las Vegas</p>
+            <p>Sacramento</p>
+            <p>Oklahoma City</p>
+        </div>
+        <div>
+            <p class="empty-header">&nbsp;</p>
+            <p>Columbus</p>
+            <p>New Mexico</p>
+            <p>Albuquerque</p>
+            <p>Sacramento</p>
+            <p>New Orleans</p>
+        </div>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-links">
+        <div>
+            <h4>COMPANY</h4>
+            <p>About Us</p>
+            <p>Team</p>
+            <p>Careers</p>
+            <p>blog</p>
+        </div>
+        <div>
+            <h4>CONTACT</h4>
+            <p>Help & Support</p>
+            <p>Partner with us</p>
+            <p>Ride with us</p>
+            <p>Ride with us</p>
+        </div>
+        <div>
+            <h4>LEGAL</h4>
+            <p>Terms & Conditions</p>
+            <p>Refund & Cancellation</p>
+            <p>Privacy Policy</p>
+            <p>Cookie Policy</p>
+        </div>
+        <div>
+            <h4>LEGAL</h4>
+            <p>Terms & Conditions</p>
+            <p>Refund & Cancellation</p>
+            <p>Privacy Policy</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom-interactive">
+        <div class="follow-box">
+            <h4>FOLLOW US</h4>
+            <div class="social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+
+        <div class="subscribe-box">
+            <h3>Receive exclusive offers and discounts in your mailbox</h3>
+            <div class="email-box">
+                <div class="email-input-wrapper">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Enter Email">
+                </div>
+                <button type="button">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-end">
+        <p>All rights Reserved &copy; Group 1, 2026</p>
+        <p>Made with <i class="fa-solid fa-heart" style="color: #ffb300;"></i> by <strong>GROUP 3</strong></p>
+    </div>
+</footer>
+
+
+    <script src="./JS/app.js"></script>
+</body>
+</html>
